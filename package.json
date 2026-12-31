@@ -1,0 +1,11 @@
+{
+  "name": "pips-burrow",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "build": "node src/build.cjs"
+  },
+  "devDependencies": {
+    "sharp": "0.35.6"
+  }
+}
